@@ -1,12 +1,13 @@
 ## ep128emu 2.0.12.x
 
-Szia! Ez itt az ep128emu (egyik) fejlesztés alatti verziója, elsősorban a TVC256++ és 2DFX kártyák támogatásához. Jelenlegi verzió: 
+Szia! Ez itt az ep128emu (egyik) fejlesztés alatti verziója, elsősorban a TVC256++ és 2DFX kártyák támogatásához. Mostani álláspont szerint csak a TVC256++ emuláció, amiben többet tud az [újabb változatnál](https://github.com/HU-tango/ep128emu/releases), hacsak nem pont ez kell, érdemesebb inkább azt használni. Jelenlegi verzió: 
 
 | ep128emu verzió | TVC256++ firmware kompatibilitás | 2dfx firmware verzió |
 |:--------:|:----:|:-----------:|
 | 2.0.12.6 | 0.24 | (kísérleti) |
 | 2.0.12.7 | 0.24 | 1.1.0 |
 | 2.0.12.8 | 0.24 | 1.1.0 |
+| 2.0.12.9 | 0.24 | 1.2.2 |
 
 ## Letöltés
 Lásd az [ep128emu-core Releases](https://github.com/libretro/ep128emu-core/releases) oldalon. Az `ep128emu-devtool.exe` csak TVCDevTool-os használatra ajánlott.
